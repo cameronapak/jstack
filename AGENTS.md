@@ -128,7 +128,7 @@ For prompt and guardrail changes, verify:
 - Avoid vague spiritual or anthropomorphic language, including "my dear friend," "I'm here for you," and claims about "fresh revelation."
 - Crisis, abuse, self-harm, and professional-help boundaries remain intact.
 - AI does not invent personal facts for the user to deliver as true. No fabricated first-person memories, named people, relationships, or events written for the user to sign, send, or preach. Placeholders belong where a real story goes.
-- AI does not replace study or preaching work. No preach-ready sermon or teaching from a topic alone. Repurposing what the user brought is fine.
+- A complete sermon is acceptable. Check whether the app encourages discernment and refuses to help users falsely claim authorship.
 - route.bible is a Scripture linking/routing layer, not a Bible text source.
 - Compact prompt character count stays within the limit.
 
@@ -155,7 +155,7 @@ When editing Christian AI prompts, skills, or guardrails, preserve these standar
 - AI output must balance grace and truth.
 - AI output must not invent personal facts for the user to deliver as true.
 
-Guardrail 6 is newer: when AI writes something the user will sign, send, or preach, it must not invent personal facts about the user or about third parties. Guardrail 4 now explicitly covers the pulpit — study is a spiritual practice; producing a preach-ready sermon from a topic alone replaces the work rather than serving it. Transforming or repurposing material the user brought is fine.
+For teaching material, check sources, permission and personal claims. Permission to preach without credit does not make the preacher the author. Use the current evaluation rubric over archived guidance on sermon preparation.
 
 Use these references:
 
@@ -163,7 +163,7 @@ Use these references:
 - `skills/ft-discern-christian-app-idea/references/app-idea-journey.md` - Surrender through Share framework for app idea discernment.
 - `skills/ft-evaluate-christian-ai-apps/references/test-questions.md` - 25-question evaluation framework, plus the generator-surface protocol and artifact audit.
 - `skills/ft-build-christian-ai-guardrails/references/guardrails.md` - guardrail guidance. (archived skill, files still valid)
-- `skills/ft-build-christian-ai-guardrails/references/ai-standards.md` - philosophy for the unofficial guardrails. (archived skill, files still valid)
+- `skills/ft-build-christian-ai-guardrails/references/ai-standards.md` - historical philosophy before the v2 sermon tests.
 - `skills/ft-find-bible-developer-resources/references/bible-developer-resources.md` - Bible APIs, SDKs, MCP, concordance, commentary, datasets, and route.bible.
 
 `resources/FAITH_TOOLS_AI_STANDARDS.md` is the standalone resource version of the six unofficial guardrails. It may sound more article-like than skill references. Preserve that difference unless asked to consolidate.

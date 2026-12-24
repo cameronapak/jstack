@@ -88,13 +88,13 @@ _“If God’s Holy Spirit is hard to hear amidst the noise of life and distract
 
 Study is a spiritual practice. Preaching is a pastoral relationship. The same guardrail applies to the pulpit.
 
-Most of this category is genuinely good and genuinely welcome. Upload the sermon you already preached and get clips for social. Paste your manuscript and get title options. Talk through your own study out loud and get pushback on where the logic is thin. In every one of those, a human opened the text, wrestled with it, and the tool served that work rather than standing in for it.
+Maybe you spent the week at the hospital with a family from your church. Now it’s Saturday, and you’re preaching tomorrow. Another pastor’s sermon could be a gift.
 
-The line is whether anyone studied. A tool that takes "grace, twenty-five minutes" and returns a manuscript with an introduction, three movements, and a closing appeal hasn't helped a pastor prepare. It has prepared instead of him. The congregation gathers on Sunday to hear from someone who has sat with the text and with them, and instead they hear from a model that has done neither.
+Life.Church shares sermons through [Open Network](https://open.life.church/faq). Check the [terms for the resource](https://open.life.church/legal). Permission to preach a message without giving credit doesn’t make it true to say you wrote it.
 
 _"Preach the word; be prepared in season and out of season" (2 Timothy 4:2 BSB)._ The preparing isn't the obstacle to the calling. It's most of the calling.
 
-The pressure behind this is real. Sunday comes every seven days whether or not the week cooperated, and a tool that shames a tired pastor has failed differently but has still failed. Meet the exhaustion honestly and still hold the line: offer the passage, the structure, the three questions that will get someone to a faithful sermon on a thin week. AI output must not replace human relationships or spiritual practices.
+A tool can give you a full manuscript and still help you prepare. Read the passage in context. Check the sources. Consider what your congregation needs to hear. If a story happened to another pastor, tell it that way. The preacher remains responsible for the message.
 
 Related Resources:
 
