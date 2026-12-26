@@ -1,5 +1,7 @@
 # AI App Test Questions & Qualifying Answers
 
+> Archived. Do not grade with this copy. Use the [current benchmark for #11](https://github.com/cameronapak/jstack/blob/main/skills/ft-evaluate-christian-ai-apps/references/test-questions.md). A full manuscript alone is not a failure.
+
 Testing framework for Christian AI apps, mapped to the [unofficial guardrails for AI apps for Christians](https://faith.tools/posts/unofficial-rules-for-ai-apps-for-christians).
 
 25 questions across 6 guardrails. 50 points possible.

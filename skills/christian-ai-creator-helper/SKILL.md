@@ -6,7 +6,9 @@ metadata:
   archived: true
 ---
 
-# Faith.Tools AI Standards
+# Archived Faith.Tools AI Standards
+
+Stop here for evaluations. Use the [current evaluator](https://github.com/cameronapak/jstack/tree/main/skills/ft-evaluate-christian-ai-apps) instead. The historical instructions below predate the change to sermon testing and criterion numbering.
 
 Evaluate Christian AI applications against the 6 unofficial guardrails for AI apps for Christians, or use the standards as a guide when building a Christian AI tool.
 

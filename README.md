@@ -44,7 +44,9 @@ This repo includes agent skills that package the Jesus-centered software guidanc
 ### Alignment Skills
 
 - **[ft-discern-christian-app-idea](./skills/ft-discern-christian-app-idea/)** - Discern whether and how to build a Christian app through heart alignment, the Surrender-Scour-Synergize-Sow-Share framework, and the faith.tools selection criteria.
-- **[ft-evaluate-christian-ai-apps](./skills/ft-evaluate-christian-ai-apps/)** - Evaluate Christian AI apps against the 6 unofficial guardrails using a 25-question testing framework with scoring rubrics. Covers chatbots and generator tools that draft content a pastor will deliver as their own.
+- **[ft-evaluate-christian-ai-apps](./skills/ft-evaluate-christian-ai-apps/)** - Check each AI feature against six guardrails, from Bible narration to sermon drafts. The v3 benchmark scores only applicable questions from the public set of 25. It covers [criterion 11 of 12](https://faith.tools/posts/selection-criteria), not listing eligibility.
+
+Before changing the rubric, [replay the offline cases](./docs/evaluation-cases.md) to check how the change affects coverage and review flags.
 
 ### Discovery Skills
 

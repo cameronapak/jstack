@@ -1,6 +1,6 @@
 ---
 name: ft-discern-christian-app-idea
-description: Help someone discern whether and how to build a Christian app through heart alignment, values, and practical guardrails. Covers the Surrender-Scour-Synergize-Sow-Share framework for app idea discernment and the faith.tools selection criteria for quality and doctrinal alignment. Includes the 5 AI rules at a heart level. Use when someone has an app idea for Christians, wants to know what a Christian app should embody, or is deciding whether to build at all. Not a technical implementation guide — focuses on discernment, posture, and values before writing code.
+description: Guides creators through Surrender, Scour, Synergize, Sow and Share. Use when deciding whether to build a Christian app or exploring how the 12 faith.tools criteria and six AI guardrails shape an idea before writing code.
 metadata:
   fruit: patience
 ---
@@ -66,7 +66,7 @@ Example:
 
 Once someone decides to build, what values and standards should shape the app?
 
-Read `references/selection-criteria.md` for the 10 faith.tools selection criteria, the heart behind each one, and common pitfalls to avoid (Therapeutic Deism, Health/Wealth Gospel, Cheap Grace, Legalism).
+Read `references/selection-criteria.md` for the 12 faith.tools selection criteria. Distinguish requirements from suggestions. Leave creator reflections ungraded.
 
 Key posture: excellence honors God. Transparency in pricing. Safeguarding from harmful content. Doctrinal alignment. Serving the global Church, not just one congregation.
 
@@ -96,7 +96,7 @@ Keep it short. Match the tone of the conversation.
 
 ## If the App Uses AI
 
-If the app includes AI-generated content, there are additional expectations. The 6 unofficial guardrails for AI apps are covered at a heart level in the selection criteria reference.
+For each AI feature, consider the [six guardrails](https://faith.tools/posts/unofficial-rules-for-ai-apps-for-christians). Use `ft-evaluate-christian-ai-apps` for testing an existing feature.
 
 If the idea includes personalized spiritual guidance, suggested obedience steps, prayer responses, Bible interpretation, or journaling analysis, treat it as AI-sensitive. Pause to clarify whether suggestions are curated, human-authored, or AI-generated before continuing.
 
@@ -105,4 +105,4 @@ For implementation guidance (Bible APIs, system prompt templates, MCP servers, R
 ## References
 
 - `references/app-idea-journey.md` — The Surrender→Share framework with prayers, search guidance, synergize spectrum, technical reality checks, and the open-handed collaboration posture
-- `references/selection-criteria.md` — The 10 selection criteria, common pitfalls, and the heart behind why these standards exist
+- `references/selection-criteria.md` — The 12 selection criteria, common pitfalls, and the heart behind why these standards exist

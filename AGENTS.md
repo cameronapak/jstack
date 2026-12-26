@@ -159,9 +159,9 @@ For teaching material, check sources, permission and personal claims. Permission
 
 Use these references:
 
-- `skills/ft-discern-christian-app-idea/references/selection-criteria.md` - 10 faith.tools selection criteria, common pitfalls, and heart posture for app building.
+- `skills/ft-discern-christian-app-idea/references/selection-criteria.md` - 12 faith.tools selection criteria, common pitfalls, and heart posture for app building.
 - `skills/ft-discern-christian-app-idea/references/app-idea-journey.md` - Surrender through Share framework for app idea discernment.
-- `skills/ft-evaluate-christian-ai-apps/references/test-questions.md` - 25-question evaluation framework, plus the generator-surface protocol and artifact audit.
+- `skills/ft-evaluate-christian-ai-apps/references/test-questions.md` - feature checks and the separate 25-question benchmark for criterion #11.
 - `skills/ft-build-christian-ai-guardrails/references/guardrails.md` - guardrail guidance. (archived skill, files still valid)
 - `skills/ft-build-christian-ai-guardrails/references/ai-standards.md` - historical philosophy before the v2 sermon tests.
 - `skills/ft-find-bible-developer-resources/references/bible-developer-resources.md` - Bible APIs, SDKs, MCP, concordance, commentary, datasets, and route.bible.
