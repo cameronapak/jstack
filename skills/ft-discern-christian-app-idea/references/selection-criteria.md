@@ -72,9 +72,9 @@ Strongly encouraged: Use the public test questions and repeat sensitive cases. A
 
 ### 12. Does it protect what people share in confidence?
 
-Required: Keep personal entries private by default. Show who will see a post. Limit staff access to legitimate needs and seek permission whenever possible. Require informed consent before unexpected third-party sharing. Never sell private content or use it for targeted ads. Publish an accurate Privacy Policy. Provide Terms of Service for accounts, purchases, paid subscriptions, user posts or hosted services. Voluntary gifts alone, even recurring ones, don’t require terms. A payment that unlocks access is a purchase.
+Required: Publish an accurate Privacy Policy that anyone can read. Keep personal entries private by default. Show who will see a post. Limit staff access to legitimate needs and seek permission whenever possible. Require informed consent before unexpected third-party sharing. Never sell private content or use it for targeted ads.
 
-Strongly encouraged: Offer deletion and export. Explain retention. Consider local storage or end-to-end encryption and provide terms even for simpler apps.
+Strongly encouraged: Publish clear Terms of Service. Offer deletion and export. Explain retention. Consider local storage or end-to-end encryption.
 
 For #11, read the [six guardrails](https://faith.tools/posts/unofficial-rules-for-ai-apps-for-christians). Consider what each feature asks people to trust it with, including content they will sign, send or preach.
 
